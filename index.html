@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kauany costa | Portfólio</title>
+  
+  <!-- Fontes do Google -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@400;500&family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+  
+  <!-- Estilo CSS -->
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+
+  <!-- Cabeçalho com o Menu de Navegação -->
+  <header class="header container flex-between">
+    <nav class="nav flex-center">
+      <!-- Botões que abrem os modais -->
+      <button class="nav-btn" onclick="openModal('modal-sobre')">Sobre mim</button>
+      <button class="nav-btn" onclick="openModal('modal-tecnologias')">Tecnologias</button>
+    </nav>
+    <div class="social-links flex-center">
+      <a href="https://www.instagram.com/kau_anycs" target="_blank" rel="noopener noreferrer">Instagram</a>
+      <button class="nav-btn" onclick="openModal('modal-email')">E-mail</button>
+    </div>
+  </header>
+
+  <!-- Seção Principal (Hero) -->
+  <main class="hero container grid-2-col">
+    <div class="hero-content flex-column">
+      <h1 class="title">Kauany costa silva</h1>
+      <p class="subtitle">Estudante de Informática para Internet • IFRN</p>
+      
+      <p class="description">
+        Tenho 17 anos, moro em Natal/RN e gosto bastante de tecnologia e desenvolvimento web. E atualmente me dedico aos estudos no IFRN da zona norte.
+      </p>
+
+      <a href="https://www.instagram.com/kau_anycs" target="_blank" rel="noopener noreferrer" class="btn btn-primary">Vamos conversar &rsaquo;</a>
+    </div>
+
+    <!-- Foto de Perfil -->
+    <div class="hero-image flex-center">
+      <img src="assets/img/foto.jpg.jpeg" alt="Foto de kauany costa">
+    </div>
+  </main>
+
+  <!-- ==================== JANELAS MODAIS (CONTEÚDOS AO CLICAR) ==================== -->
+
+  <!-- 1. Modal Sobre Mim -->
+  <div id="modal-sobre" class="modal">
+    <div class="modal-content">
+      <span class="close-btn" onclick="closeModal('modal-sobre')">&times;</span>
+      <h2>Sobre mim</h2>
+      <p class="modal-text">
+        Olá! Meu nome é Kauany, tenho 17 anos e moro em Natal/RN.
+
+        Sou estudante e tenho grande interesse em aprender e desenvolver novas habilidades. Além dos estudos, sou apaixonada por vôlei e faço parte do time da Zona Norte (ZN), onde tenho a oportunidade de praticar o esporte que gosto, trabalhar em equipe e buscar sempre evoluir, tanto dentro quanto fora da quadra.
+        
+      </p>
+    </div>
+  </div>
+
+  <!-- 2. Modal Tecnologias -->
+  <div id="modal-tecnologias" class="modal">
+    <div class="modal-content">
+      <span class="close-btn" onclick="closeModal('modal-tecnologias')">&times;</span>
+      <h2>Tecnologias & Ferramentas</h2>
+      <p class="modal-text">Confira as linguagens e tecnologias que estudo e pratico atualmente:</p>
+      <div class="tech-tags flex-wrap" style="margin-top: 15px;">
+        <span class="tech-card">HTML5 & CSS3</span>
+        <span class="tech-card">JavaScript</span>
+        <span class="tech-card">Git & GitHub</span>
+        <span class="tech-card">UI/UX Design</span>
+        <span class="tech-card">Lógica de Programação</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- 3. Modal E-mail -->
+  <div id="modal-email" class="modal">
+    <div class="modal-content">
+      <span class="close-btn" onclick="closeModal('modal-email')">&times;</span>
+      <h2>Entre em contato</h2>
+      <p class="modal-text">Você pode me enviar uma mensagem diretamente no meu e-mail institucional:</p>
+      <div class="email-box">
+        <code>costa.kauany@escolar.ifrn.edu.br</code>
+      </div>
+      <a href="mailto:costa.kauany@escolar.ifrn.edu.br" class="btn btn-primary" style="margin-top: 15px; text-align: center;">Enviar E-mail</a>
+    </div>
+  </div>
+
+  <!-- JavaScript para controlar os cliques e janelas -->
+  <script src="assets/js/script.js"></script>
+</body>
+</html>
